@@ -1,0 +1,80 @@
+{
+  "best_val": 0.06143192890643453,
+  "best_weights_path": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_mlpwide_d256_b4_r4/mlpwide_d256_b4_r4_trial_0002/checkpoints/best.weights.h5",
+  "checkpoint_metrics": {
+    "last_loss": -1.094628095626831,
+    "last_nmse_ls": 0.28055763244628906,
+    "last_nmse_prop": 0.12774448096752167
+  },
+  "last_metrics": {
+    "ebno_db": -5.90297269821167,
+    "learning_rate": 0.0003724577254615724,
+    "loss": -1.094628095626831,
+    "loss_nll": -1.1130777597427368,
+    "nmse_ls": 0.28055763244628906,
+    "nmse_prop": 0.12774448096752167,
+    "num_users": 4,
+    "step": 6000,
+    "step_elapsed_s": 174.9220276250271,
+    "steps_per_s": 1.6741846942733076,
+    "training_elapsed_s": 3583.833982310025,
+    "val_batch_size": 32,
+    "val_ebno_db": "multi",
+    "val_ebno_db_values": [
+      -4.0,
+      -2.0,
+      0.0,
+      2.0,
+      4.0
+    ],
+    "val_microbatch_size": 16,
+    "val_nmse_ls": 0.11933516274439171,
+    "val_nmse_prop": 0.06143192890643453,
+    "val_snr_hist": {
+      "-2.0": 20,
+      "-4.0": 24,
+      "0.0": 25,
+      "2.0": 17,
+      "4.0": 10
+    },
+    "val_user_count_hist": {
+      "1": 5,
+      "2": 15,
+      "3": 35,
+      "4": 41
+    }
+  },
+  "latest_step": 6000,
+  "latest_training_state_checkpoint": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_mlpwide_d256_b4_r4/mlpwide_d256_b4_r4_trial_0002/checkpoints/training_state/ckpt-6000",
+  "resume_enabled": true,
+  "save_reason": "periodic",
+  "total_steps": 12000,
+  "training_complete": false,
+  "training_parameters": {
+    "batch_size_eval": 32,
+    "batch_size_train": 32,
+    "current_learning_rate": 0.0003724577254615724,
+    "eval_every": 1000,
+    "evaluation_seed": 1007,
+    "grad_clip_norm": 0.5,
+    "learning_rate": 0.0005347152402954314,
+    "learning_rate_schedule": {
+      "decay_rate": 0.96,
+      "decay_steps": 15000.0,
+      "final_fraction": 0.1214426975329714,
+      "learning_rate": 0.0005347152402954314,
+      "polynomial_power": 1.0,
+      "restart_first_decay_steps": 2500.0,
+      "restart_m_mul": 0.8,
+      "restart_t_mul": 2.0,
+      "schedule": "cosine_decay"
+    },
+    "memory_cleanup_every_steps": 100,
+    "nmse_loss_weight": 0.14442597067380863,
+    "seed": 7,
+    "training_seed": 7,
+    "val_microbatch_size": 16,
+    "val_steps": 96,
+    "weight_decay": 2.6403771590562237e-07
+  }
+}

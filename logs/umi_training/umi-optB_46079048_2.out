@@ -1,0 +1,141 @@
+[ENV] Reusing portable venv: /home/rsadve1/scratch/.vevn_upair_potable
+[ENV] Checking installed package metadata only; TensorFlow/Sionna are not imported here.
+[ENV] Python 3.11.5
+[ENV] numpy 1.26.4+computecanada
+[ENV] pandas 2.2.3+computecanada
+[ENV] matplotlib 3.10.0+computecanada
+[ENV] PyYAML 6.0.2+computecanada
+[ENV] scipy 1.15.1+computecanada
+[ENV] tensorflow 2.15.1+computecanada
+[ENV] sionna-no-rt 1.2.1
+[ENV] optuna 4.8.0+computecanada
+[ENV] Skipping TensorFlow/Sionna import check on this node. Set UPAIR_DEEP_IMPORT_CHECK=1 to test imports explicitly.
+[ENV] Ready: REPO=/home/rsadve1/scratch/Extended_UPAIR_Narval_b32m16_portable_underUMI
+[ENV] Ready: VENV=/home/rsadve1/scratch/.vevn_upair_potable
+[GPUCHECK] host=fc10615
+[GPUCHECK] CUDA_VISIBLE_DEVICES=0
+GPU 0: NVIDIA H100 80GB HBM3 (UUID: GPU-4d2861ad-15fe-3a2c-7150-2086ed41a388)
+Sat Jun 27 12:50:16 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.03             Driver Version: 580.159.03     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:4C:00.0 Off |                    0 |
+| N/A   23C    P0             66W /  700W |       0MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+2026-06-27 12:50:22.436310: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-06-27 12:50:22.437577: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-06-27 12:50:22.523448: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+[GPUCHECK] CUDA_VISIBLE_DEVICES = 0
+[GPUCHECK] tf_gpus = [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+[GPUCHECK] matmul_sum = 33644356.0
+[GPUCHECK] sionna_seed_ok = 0.9606213569641113
+[GPUCHECK] PASS
+2026-06-27 12:50:35.768219: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-06-27 12:50:35.768318: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-06-27 12:50:35.770012: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-06-27 12:50:39.685081: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-06-27 12:50:39.685204: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-06-27 12:50:39.686898: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+[GUARD] PASS: all 7 trained checkpoints are unchanged.
+[I 2026-06-27 12:50:45,022] A new study created in RDB with name: umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2
+[PREPARE] stage=B variant=deep_d256_b6_r2 study=umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2 storage=sqlite:////scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/UMI_training/optuna_db/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2.db
+/home/rsadve1/scratch/.vevn_upair_potable/lib/python3.11/site-packages/optuna/_experimental.py:33: ExperimentalWarning: Argument ``multivariate`` is an experimental feature. The interface can change in the future.
+  optuna_warn(
+/home/rsadve1/scratch/.vevn_upair_potable/lib/python3.11/site-packages/optuna/_experimental.py:33: ExperimentalWarning: Argument ``group`` is an experimental feature. The interface can change in the future.
+  optuna_warn(
+[I 2026-06-27 12:50:46,172] Using an existing study with name 'umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2' instead of creating a new one.
+[OPTUNA] loaded 6 candidates from source study=umiNorm_v1_b32_prb8_u34610_1dmrs_stageA_deep_d256_b6_r2
+[OPTUNA] enqueued stage=B source_rank=1 params={'grad_clip_norm': 0.5, 'residual_scale': 0.3460995726258102, 'nmse_loss_weight': 0.48436560251525473, 'learning_rate_schedule': 'constant', 'weight_decay': 4.091012719746439e-07, 'dropout': 0.0454684464868393, 'learning_rate': 0.0009175824708006568}
+[OPTUNA] enqueued stage=B source_rank=2 params={'grad_clip_norm': 0.5, 'residual_scale': 0.3505540117207723, 'nmse_loss_weight': 0.30075331676229844, 'learning_rate_schedule': 'polynomial_decay', 'learning_rate_decay_fraction': 1.25, 'learning_rate_polynomial_power': 1.9583023083951345, 'weight_decay': 1.1466706433076556e-07, 'dropout': 0.08782697630221006, 'learning_rate_final_fraction': 0.1311613586599023, 'learning_rate': 0.0009592546085393783}
+[OPTUNA] enqueued stage=B source_rank=3 params={'grad_clip_norm': 0.5, 'residual_scale': 0.22990166745555007, 'nmse_loss_weight': 0.16251789877216094, 'learning_rate_schedule': 'constant', 'weight_decay': 1.2083509754787337e-07, 'dropout': 0.10909540498640775, 'learning_rate': 0.0009643418646698049}
+[OPTUNA] enqueued stage=B source_rank=4 params={'grad_clip_norm': 0.5, 'residual_scale': 0.37019936326045155, 'nmse_loss_weight': 0.12057887170216385, 'learning_rate_schedule': 'polynomial_decay', 'learning_rate_decay_fraction': 1.0, 'learning_rate_polynomial_power': 1.955717493414353, 'weight_decay': 1.1859701871838162e-07, 'dropout': 0.1079493254225414, 'learning_rate_final_fraction': 0.1285119138898518, 'learning_rate': 0.0009951575462592785}
+[OPTUNA] enqueued stage=B source_rank=5 params={'grad_clip_norm': 0.5, 'residual_scale': 0.5140994248971258, 'nmse_loss_weight': 0.14471917040146945, 'learning_rate_schedule': 'cosine_decay', 'learning_rate_decay_fraction': 0.75, 'weight_decay': 2.2392225291228357e-07, 'dropout': 0.05381820569592541, 'learning_rate_final_fraction': 0.05727073689446709, 'learning_rate': 0.0011389546245759569}
+[OPTUNA] enqueued stage=B source_rank=6 params={'grad_clip_norm': 0.5, 'residual_scale': 0.6548860289390384, 'nmse_loss_weight': 0.05813033561196787, 'learning_rate_schedule': 'cosine_decay', 'learning_rate_decay_fraction': 0.75, 'weight_decay': 9.040091747332144e-06, 'dropout': 0.05667887955460827, 'learning_rate_final_fraction': 0.02308016679308127, 'learning_rate': 0.0004568972058255479}
+[OPTUNA-ISO] resume_state stage=B completed_trials=0 pruned_trials=0 finished_trials=0 failed_trials=0 nonfailed_trials=6 n_trials_request=6 max_attempts=6 target_total_trials=6 attempts_to_run=6 steps=12000 trial_process_isolation=1
+[OPTUNA-ISO] starting stage=B trial=0 trial_id=1 params={'batch_size_train': 32, 'batch_size_eval': 32, 'learning_rate_schedule': 'constant', 'learning_rate': 0.0009175824708006568, 'learning_rate_decay_fraction': 1.0, 'learning_rate_final_fraction': 0.05, 'learning_rate_polynomial_power': 1.0, 'weight_decay': 4.091012719746439e-07, 'nmse_loss_weight': 0.48436560251525473, 'grad_clip_norm': 0.5, 'dropout': 0.0454684464868393, 'residual_scale': 0.3460995726258102}
+[OPTUNA-ISO] launching worker trial=0 pid=<pending> params={'batch_size_train': 32, 'batch_size_eval': 32, 'learning_rate_schedule': 'constant', 'learning_rate': 0.0009175824708006568, 'learning_rate_decay_fraction': 1.0, 'learning_rate_final_fraction': 0.05, 'learning_rate_polynomial_power': 1.0, 'weight_decay': 4.091012719746439e-07, 'nmse_loss_weight': 0.48436560251525473, 'grad_clip_norm': 0.5, 'dropout': 0.0454684464868393, 'residual_scale': 0.3460995726258102}
+2026-06-27 12:50:47.291955: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-06-27 12:50:47.292056: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-06-27 12:50:47.293740: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+[OPTUNA-WORKER] start trial=0 pid=794960 TF_GPU_ALLOCATOR=cuda_malloc_async TF_FORCE_GPU_ALLOW_GROWTH=true
+[OPTUNA-WORKER] visible_gpus=[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+[TRAIN] optimizer lr_schedule=constant learning_rate=0.000917582 weight_decay=4.09101e-07
+[TRAIN] seeds active_seed=7 training_seed=7 evaluation_seed=1007
+[TRAIN] starting from scratch
+2026-06-27 12:51:16.257731: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape inaxial_block_0/dropout/dropout_2/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1782589878.693740  794984 device_compiler.h:186] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+[TRAIN] step=00001 loss=-1.58919 nmse_prop=0.06349 nmse_ls=0.06349 lr=9.176e-04 step_time=22.516s steps_per_s=0.044 gpu_mem=0.12GiB peak=10.50GiB
+[TRAIN] step=00100 loss=-0.95869 nmse_prop=0.13093 nmse_ls=0.13578 lr=9.176e-04 step_time=0.447s steps_per_s=1.111 gpu_mem=0.18GiB peak=10.62GiB
+[TRAIN] step=00200 loss=-1.48516 nmse_prop=0.07860 nmse_ls=0.07964 lr=9.176e-04 step_time=0.456s steps_per_s=1.495 gpu_mem=0.18GiB peak=10.62GiB
+[TRAIN] step=00300 loss=-0.45467 nmse_prop=0.20845 nmse_ls=0.23163 lr=9.176e-04 step_time=0.450s steps_per_s=1.687 gpu_mem=0.18GiB peak=10.62GiB
+[TRAIN] step=00400 loss=-1.24026 nmse_prop=0.10218 nmse_ls=0.10979 lr=9.176e-04 step_time=0.445s steps_per_s=1.805 gpu_mem=0.18GiB peak=10.62GiB
+[TRAIN] step=00500 loss=-1.59212 nmse_prop=0.07469 nmse_ls=0.07969 lr=9.176e-04 step_time=0.423s steps_per_s=1.884 gpu_mem=0.18GiB peak=10.62GiB
+[TRAIN] step=00600 loss=-1.10220 nmse_prop=0.11698 nmse_ls=0.14908 lr=9.176e-04 step_time=0.427s steps_per_s=1.943 gpu_mem=0.18GiB peak=10.62GiB
+[TRAIN] step=00700 loss=-0.60151 nmse_prop=0.18484 nmse_ls=0.27021 lr=9.176e-04 step_time=0.423s steps_per_s=1.987 gpu_mem=0.18GiB peak=10.62GiB
+[TRAIN] step=00800 loss=-1.64830 nmse_prop=0.07230 nmse_ls=0.08860 lr=9.176e-04 step_time=0.423s steps_per_s=2.019 gpu_mem=0.18GiB peak=10.62GiB
+[TRAIN] step=00900 loss=-1.92863 nmse_prop=0.05488 nmse_ls=0.05912 lr=9.176e-04 step_time=0.447s steps_per_s=2.045 gpu_mem=0.18GiB peak=10.62GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=1000 val_nmse=0.0761527
+[TRAIN] step=01000 loss=-1.16935 nmse_prop=0.10818 nmse_ls=0.21249 lr=9.176e-04 step_time=230.707s steps_per_s=1.400 gpu_mem=0.19GiB peak=10.62GiB
+[TRAIN] saved resumable state at step=1000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2/deep_d256_b6_r2_trial_0000/checkpoints/training_state/ckpt-1000
+[OPTUNA-WORKER] trial=0 report step=1000 value=-1.1478543
+[TRAIN] step=01100 loss=-0.84255 nmse_prop=0.15057 nmse_ls=0.23228 lr=9.176e-04 step_time=0.450s steps_per_s=1.444 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=01200 loss=-2.00250 nmse_prop=0.04992 nmse_ls=0.05744 lr=9.176e-04 step_time=0.444s steps_per_s=1.489 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=01300 loss=-1.32685 nmse_prop=0.09821 nmse_ls=0.17961 lr=9.176e-04 step_time=0.398s steps_per_s=1.530 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=01400 loss=-2.09831 nmse_prop=0.04980 nmse_ls=0.06128 lr=9.176e-04 step_time=0.421s steps_per_s=1.567 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=01500 loss=-1.60490 nmse_prop=0.07761 nmse_ls=0.11108 lr=9.176e-04 step_time=0.422s steps_per_s=1.601 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=01600 loss=-0.79800 nmse_prop=0.15869 nmse_ls=0.26688 lr=9.176e-04 step_time=0.444s steps_per_s=1.631 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=01700 loss=-1.38037 nmse_prop=0.09284 nmse_ls=0.16289 lr=9.176e-04 step_time=0.422s steps_per_s=1.660 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=01800 loss=-1.11407 nmse_prop=0.12266 nmse_ls=0.20065 lr=9.176e-04 step_time=0.444s steps_per_s=1.685 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=01900 loss=-1.00449 nmse_prop=0.12946 nmse_ls=0.26106 lr=9.176e-04 step_time=0.422s steps_per_s=1.708 gpu_mem=0.19GiB peak=10.63GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=2000 val_nmse=0.0692771
+[TRAIN] step=02000 loss=-1.16935 nmse_prop=0.11125 nmse_ls=0.19441 lr=9.176e-04 step_time=220.000s steps_per_s=1.454 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] saved resumable state at step=2000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2/deep_d256_b6_r2_trial_0000/checkpoints/training_state/ckpt-2000
+[OPTUNA-WORKER] trial=0 report step=2000 value=-1.175133
+[TRAIN] step=02100 loss=-1.38910 nmse_prop=0.09256 nmse_ls=0.14375 lr=9.176e-04 step_time=0.445s steps_per_s=1.479 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=02200 loss=-1.07028 nmse_prop=0.12440 nmse_ls=0.22946 lr=9.176e-04 step_time=0.444s steps_per_s=1.503 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=02300 loss=-1.93686 nmse_prop=0.05734 nmse_ls=0.08558 lr=9.176e-04 step_time=0.421s steps_per_s=1.525 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=02400 loss=-1.06266 nmse_prop=0.12488 nmse_ls=0.23069 lr=9.176e-04 step_time=0.447s steps_per_s=1.547 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=02500 loss=-1.62292 nmse_prop=0.07391 nmse_ls=0.13670 lr=9.176e-04 step_time=0.422s steps_per_s=1.567 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=02600 loss=-1.45878 nmse_prop=0.08635 nmse_ls=0.15073 lr=9.176e-04 step_time=0.445s steps_per_s=1.586 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=02700 loss=-1.53489 nmse_prop=0.08010 nmse_ls=0.14896 lr=9.176e-04 step_time=0.423s steps_per_s=1.604 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=02800 loss=-1.36751 nmse_prop=0.09396 nmse_ls=0.21710 lr=9.176e-04 step_time=0.402s steps_per_s=1.622 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=02900 loss=-2.06973 nmse_prop=0.04994 nmse_ls=0.08061 lr=9.176e-04 step_time=0.422s steps_per_s=1.638 gpu_mem=0.19GiB peak=10.63GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=3000 val_nmse=0.0658467
+[TRAIN] step=03000 loss=-1.05228 nmse_prop=0.12464 nmse_ls=0.24963 lr=9.176e-04 step_time=220.969s steps_per_s=1.474 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] saved resumable state at step=3000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2/deep_d256_b6_r2_trial_0000/checkpoints/training_state/ckpt-3000
+[OPTUNA-WORKER] trial=0 report step=3000 value=-1.1932579
+[TRAIN] step=03100 loss=-1.28374 nmse_prop=0.10193 nmse_ls=0.21744 lr=9.176e-04 step_time=0.423s steps_per_s=1.490 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=03200 loss=-2.01720 nmse_prop=0.05604 nmse_ls=0.07683 lr=9.176e-04 step_time=0.446s steps_per_s=1.507 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=03300 loss=-1.10635 nmse_prop=0.11976 nmse_ls=0.24084 lr=9.176e-04 step_time=0.446s steps_per_s=1.523 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=03400 loss=-2.21019 nmse_prop=0.04569 nmse_ls=0.06190 lr=9.176e-04 step_time=0.447s steps_per_s=1.538 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=03500 loss=-1.97182 nmse_prop=0.05579 nmse_ls=0.08218 lr=9.176e-04 step_time=0.453s steps_per_s=1.552 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=03600 loss=-1.72320 nmse_prop=0.06942 nmse_ls=0.11047 lr=9.176e-04 step_time=0.447s steps_per_s=1.566 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=03700 loss=-1.23552 nmse_prop=0.10643 nmse_ls=0.21251 lr=9.176e-04 step_time=0.448s steps_per_s=1.579 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=03800 loss=-1.59010 nmse_prop=0.07708 nmse_ls=0.13608 lr=9.176e-04 step_time=0.446s steps_per_s=1.592 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] step=03900 loss=-2.09050 nmse_prop=0.04796 nmse_ls=0.11536 lr=9.176e-04 step_time=0.378s steps_per_s=1.604 gpu_mem=0.19GiB peak=10.63GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=4000 val_nmse=0.0614155
+[TRAIN] step=04000 loss=-2.25525 nmse_prop=0.04398 nmse_ls=0.06770 lr=9.176e-04 step_time=220.857s steps_per_s=1.484 gpu_mem=0.19GiB peak=10.63GiB
+[TRAIN] saved resumable state at step=4000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2/deep_d256_b6_r2_trial_0000/checkpoints/training_state/ckpt-4000
+[OPTUNA-WORKER] trial=0 report step=4000 value=-1.2325153
