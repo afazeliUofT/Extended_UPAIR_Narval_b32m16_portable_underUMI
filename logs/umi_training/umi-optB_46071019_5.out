@@ -636,3 +636,387 @@ WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objec
 [TRAIN] step=04200 loss=-1.45057 nmse_prop=0.08851 nmse_ls=0.17092 lr=5.809e-04 step_time=0.483s steps_per_s=1.428 gpu_mem=0.23GiB peak=13.00GiB
 [TRAIN] step=04300 loss=-1.47504 nmse_prop=0.08758 nmse_ls=0.25086 lr=5.809e-04 step_time=0.440s steps_per_s=1.439 gpu_mem=0.23GiB peak=13.00GiB
 [TRAIN] step=04400 loss=-1.38032 nmse_prop=0.09571 nmse_ls=0.26452 lr=5.809e-04 step_time=0.441s steps_per_s=1.449 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=04500 loss=-1.99992 nmse_prop=0.05602 nmse_ls=0.08392 lr=5.809e-04 step_time=0.483s steps_per_s=1.459 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=04600 loss=-2.13010 nmse_prop=0.04962 nmse_ls=0.07251 lr=5.809e-04 step_time=0.483s steps_per_s=1.468 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=04700 loss=-2.07813 nmse_prop=0.05441 nmse_ls=0.08197 lr=5.809e-04 step_time=0.485s steps_per_s=1.478 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=04800 loss=-1.24854 nmse_prop=0.10549 nmse_ls=0.22764 lr=5.809e-04 step_time=0.484s steps_per_s=1.487 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=04900 loss=-2.40549 nmse_prop=0.03776 nmse_ls=0.07518 lr=5.809e-04 step_time=0.440s steps_per_s=1.496 gpu_mem=0.23GiB peak=13.00GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=5000 val_nmse=0.0566279
+[TRAIN] step=05000 loss=-1.41287 nmse_prop=0.09241 nmse_ls=0.22950 lr=5.809e-04 step_time=220.611s steps_per_s=1.410 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] saved resumable state at step=5000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0002/checkpoints/training_state/ckpt-5000
+[OPTUNA-WORKER] trial=2 report step=5000 value=-1.2762959
+[TRAIN] step=05100 loss=-1.88253 nmse_prop=0.06047 nmse_ls=0.12562 lr=5.809e-04 step_time=0.462s steps_per_s=1.419 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=05200 loss=-2.00959 nmse_prop=0.05519 nmse_ls=0.09053 lr=5.809e-04 step_time=0.484s steps_per_s=1.428 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=05300 loss=-1.79585 nmse_prop=0.06554 nmse_ls=0.14373 lr=5.809e-04 step_time=0.461s steps_per_s=1.437 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=05400 loss=-1.30215 nmse_prop=0.10192 nmse_ls=0.23035 lr=5.809e-04 step_time=0.485s steps_per_s=1.445 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=05500 loss=-1.42550 nmse_prop=0.09118 nmse_ls=0.22926 lr=5.809e-04 step_time=0.465s steps_per_s=1.454 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=05600 loss=-1.72741 nmse_prop=0.06957 nmse_ls=0.16259 lr=5.809e-04 step_time=0.460s steps_per_s=1.462 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=05700 loss=-1.35621 nmse_prop=0.09658 nmse_ls=0.22886 lr=5.809e-04 step_time=0.483s steps_per_s=1.469 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=05800 loss=-2.12117 nmse_prop=0.04680 nmse_ls=0.14353 lr=5.809e-04 step_time=0.418s steps_per_s=1.477 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=05900 loss=-2.18106 nmse_prop=0.04721 nmse_ls=0.08804 lr=5.809e-04 step_time=0.465s steps_per_s=1.484 gpu_mem=0.23GiB peak=13.00GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=6000 val_nmse=0.056077
+[TRAIN] step=06000 loss=-1.15020 nmse_prop=0.11888 nmse_ls=0.28056 lr=5.809e-04 step_time=223.250s steps_per_s=1.413 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] saved resumable state at step=6000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0002/checkpoints/training_state/ckpt-6000
+[OPTUNA-WORKER] trial=2 report step=6000 value=-1.3015461
+[TRAIN] step=06100 loss=-1.79392 nmse_prop=0.06782 nmse_ls=0.12806 lr=5.809e-04 step_time=0.483s steps_per_s=1.421 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=06200 loss=-1.42229 nmse_prop=0.09310 nmse_ls=0.19262 lr=5.809e-04 step_time=0.487s steps_per_s=1.428 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=06300 loss=-2.02215 nmse_prop=0.05481 nmse_ls=0.09392 lr=5.809e-04 step_time=0.488s steps_per_s=1.435 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=06400 loss=-2.52048 nmse_prop=0.03470 nmse_ls=0.08103 lr=5.809e-04 step_time=0.419s steps_per_s=1.442 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=06500 loss=-2.25724 nmse_prop=0.04511 nmse_ls=0.11278 lr=5.809e-04 step_time=0.442s steps_per_s=1.449 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=06600 loss=-1.41523 nmse_prop=0.09252 nmse_ls=0.26374 lr=5.809e-04 step_time=0.464s steps_per_s=1.456 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=06700 loss=-1.74396 nmse_prop=0.06806 nmse_ls=0.14399 lr=5.809e-04 step_time=0.483s steps_per_s=1.463 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=06800 loss=-1.36102 nmse_prop=0.09786 nmse_ls=0.26575 lr=5.809e-04 step_time=0.461s steps_per_s=1.469 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=06900 loss=-1.62078 nmse_prop=0.07535 nmse_ls=0.15941 lr=5.809e-04 step_time=0.486s steps_per_s=1.475 gpu_mem=0.23GiB peak=13.00GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=7000 val_nmse=0.0520002
+[TRAIN] step=07000 loss=-1.84470 nmse_prop=0.06154 nmse_ls=0.20037 lr=5.809e-04 step_time=220.648s steps_per_s=1.416 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] saved resumable state at step=7000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0002/checkpoints/training_state/ckpt-7000
+[OPTUNA-WORKER] trial=2 report step=7000 value=-1.3236461
+[TRAIN] step=07100 loss=-2.08130 nmse_prop=0.05175 nmse_ls=0.11656 lr=5.809e-04 step_time=0.460s steps_per_s=1.422 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=07200 loss=-2.34601 nmse_prop=0.04169 nmse_ls=0.06399 lr=5.809e-04 step_time=0.483s steps_per_s=1.428 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=07300 loss=-1.51895 nmse_prop=0.08415 nmse_ls=0.22614 lr=5.809e-04 step_time=0.465s steps_per_s=1.434 gpu_mem=0.23GiB peak=13.00GiB
+2026-06-27 14:10:12.174526: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:306] gpu_async_0 cuMemAllocAsync failed to allocate 55050240 bytes: CUDA error: out of memory (CUDA_ERROR_OUT_OF_MEMORY)
+ Reported by CUDA: Free memory/Total memory: 51249152/85017493504
+2026-06-27 14:10:12.174919: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:311] Stats: Limit:                     82576277504
+InUse:                     13849734387
+MaxInUse:                  13956917995
+NumAllocs:                    45129589
+MaxAllocSize:                506462208
+Reserved:                            0
+PeakReserved:                        0
+LargestFreeBlock:                    0
+
+2026-06-27 14:10:12.175212: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:63] Histogram of current allocation: (allocation_size_in_bytes, nb_allocation_of_that_sizes), ...;
+2026-06-27 14:10:12.175243: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1, 11
+2026-06-27 14:10:12.175260: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 4, 22461
+2026-06-27 14:10:12.175276: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 8, 48
+2026-06-27 14:10:12.175303: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 12, 12
+2026-06-27 14:10:12.175320: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 16, 9
+2026-06-27 14:10:12.175336: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 24, 10
+2026-06-27 14:10:12.175351: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 28, 8
+2026-06-27 14:10:12.175367: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 32, 3
+2026-06-27 14:10:12.175383: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 40, 4
+2026-06-27 14:10:12.175398: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 64, 6
+2026-06-27 14:10:12.175414: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 80, 4
+2026-06-27 14:10:12.175430: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 96, 2
+2026-06-27 14:10:12.175446: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 112, 6
+2026-06-27 14:10:12.175461: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 128, 27
+2026-06-27 14:10:12.175477: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 192, 8
+2026-06-27 14:10:12.175493: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 224, 2
+2026-06-27 14:10:12.175508: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 256, 22
+2026-06-27 14:10:12.175524: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 336, 2
+2026-06-27 14:10:12.175540: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 384, 34
+2026-06-27 14:10:12.175555: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 448, 2
+2026-06-27 14:10:12.175571: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 512, 24
+2026-06-27 14:10:12.175587: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 768, 8
+2026-06-27 14:10:12.175602: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 896, 3
+2026-06-27 14:10:12.175618: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1028, 1
+2026-06-27 14:10:12.175634: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1152, 4
+2026-06-27 14:10:12.175650: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1280, 375
+2026-06-27 14:10:12.175665: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1536, 5
+2026-06-27 14:10:12.175681: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1792, 2
+2026-06-27 14:10:12.175697: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2048, 1
+2026-06-27 14:10:12.175712: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2304, 1
+2026-06-27 14:10:12.175728: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2432, 1
+2026-06-27 14:10:12.175744: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2560, 36
+2026-06-27 14:10:12.175760: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2688, 2
+2026-06-27 14:10:12.175775: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 3072, 2
+2026-06-27 14:10:12.175791: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 3584, 3
+2026-06-27 14:10:12.175807: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 4864, 1
+2026-06-27 14:10:12.175822: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 5376, 2
+2026-06-27 14:10:12.175838: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 6144, 1
+2026-06-27 14:10:12.175859: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 6272, 1
+2026-06-27 14:10:12.175875: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 7296, 1
+2026-06-27 14:10:12.175891: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 8064, 1
+2026-06-27 14:10:12.175906: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 9216, 1
+2026-06-27 14:10:12.175922: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 9728, 1
+2026-06-27 14:10:12.175938: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 10752, 4
+2026-06-27 14:10:12.175953: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 11520, 24
+2026-06-27 14:10:12.175969: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 12288, 1
+2026-06-27 14:10:12.175985: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 12544, 1
+2026-06-27 14:10:12.176000: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 14336, 1
+2026-06-27 14:10:12.176021: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 16128, 2
+2026-06-27 14:10:12.176037: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 18816, 1
+2026-06-27 14:10:12.176052: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 19968, 9
+2026-06-27 14:10:12.176068: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 21504, 4
+2026-06-27 14:10:12.176084: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 25088, 1
+2026-06-27 14:10:12.176099: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 30720, 4
+2026-06-27 14:10:12.176115: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 32256, 2
+2026-06-27 14:10:12.176131: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 39936, 2
+2026-06-27 14:10:12.176147: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 40960, 34
+2026-06-27 14:10:12.176163: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 43008, 2
+2026-06-27 14:10:12.176178: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 59904, 1
+2026-06-27 14:10:12.176194: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 79872, 2
+2026-06-27 14:10:12.176210: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 81920, 4
+2026-06-27 14:10:12.176226: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 97280, 4
+2026-06-27 14:10:12.176241: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 119808, 1
+2026-06-27 14:10:12.176257: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 159744, 1
+2026-06-27 14:10:12.176273: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 163840, 5
+2026-06-27 14:10:12.176289: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 172032, 49
+2026-06-27 14:10:12.176305: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 190464, 4
+2026-06-27 14:10:12.176320: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 194560, 4
+2026-06-27 14:10:12.176336: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 216320, 3
+2026-06-27 14:10:12.176352: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 409600, 224
+2026-06-27 14:10:12.176367: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 602112, 6
+2026-06-27 14:10:12.176383: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 819200, 72
+2026-06-27 14:10:12.176404: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1376256, 1
+2026-06-27 14:10:12.176420: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2408448, 6
+2026-06-27 14:10:12.176436: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2752512, 3
+2026-06-27 14:10:12.176451: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 4128768, 7
+2026-06-27 14:10:12.176467: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 5505024, 4
+2026-06-27 14:10:12.176483: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 8257536, 2
+2026-06-27 14:10:12.176498: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 9633792, 12
+2026-06-27 14:10:12.176514: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 11010048, 6
+2026-06-27 14:10:12.176530: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 13762560, 24
+2026-06-27 14:10:12.176546: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 16515072, 6
+2026-06-27 14:10:12.176561: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 22020096, 2
+2026-06-27 14:10:12.176577: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 27525120, 6
+2026-06-27 14:10:12.176593: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 29073408, 1
+2026-06-27 14:10:12.176609: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 55050240, 169
+2026-06-27 14:10:12.176624: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 66060288, 12
+2026-06-27 14:10:12.176640: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 110100480, 24
+2026-06-27 14:10:12.176663: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:97] CU_MEMPOOL_ATTR_RESERVED_MEM_CURRENT: 83919634432
+2026-06-27 14:10:12.176692: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:99] CU_MEMPOOL_ATTR_USED_MEM_CURRENT: 13849734387
+2026-06-27 14:10:12.176717: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:100] CU_MEMPOOL_ATTR_RESERVED_MEM_HIGH: 83953188864
+2026-06-27 14:10:12.176742: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:101] CU_MEMPOOL_ATTR_USED_MEM_HIGH: 13956917995
+[TRAIN] saved resumable state at step=7345 reason=resource_exhausted: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0002/checkpoints/training_state/ckpt-7345
+[OPTUNA-WORKER] resource_exhausted trial=2: Graph execution error:
+
+Detected at node gradient_tape/delta_head/Conv2D/Conv2DBackpropInput defined at (most recent call last):
+  File "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/scripts/run_optuna_1dmrs_trial_worker.py", line 232, in <module>
+
+  File "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/scripts/run_optuna_1dmrs_trial_worker.py", line 142, in main
+
+  File "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/src/upair5g/training.py", line 659, in train_model
+
+  File "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/src/upair5g/training.py", line 261, in _train_step
+
+OOM when allocating tensor with shape[32,14,96,320] and type float on /job:localhost/replica:0/task:0/device:GPU:0 by allocator gpu_async_0
+	 [[{{node gradient_tape/delta_head/Conv2D/Conv2DBackpropInput}}]]
+Hint: If you want to see a list of allocated tensors when OOM happens, add report_tensor_allocations_upon_oom to RunOptions for current allocation info. This isn't available when running in Eager mode.
+ [Op:__inference__train_step_72781]
+[OPTUNA-ISO] FAILED trial=2 due to resource_exhausted; not counted as finished tuning evidence.
+[OPTUNA] no completed trials; skipping best-params export.
+[OPTUNA-ISO] starting stage=B trial=3 trial_id=4 params={'batch_size_train': 32, 'batch_size_eval': 32, 'learning_rate_schedule': 'constant', 'learning_rate': 0.0007749349842627399, 'learning_rate_decay_fraction': 1.0, 'learning_rate_final_fraction': 0.05, 'learning_rate_polynomial_power': 1.0, 'weight_decay': 1.1957496756294423e-07, 'nmse_loss_weight': 0.17257378079061886, 'grad_clip_norm': 0.5, 'dropout': 0.09118634538381744, 'residual_scale': 0.5088494568176662}
+[OPTUNA-ISO] launching worker trial=3 pid=<pending> params={'batch_size_train': 32, 'batch_size_eval': 32, 'learning_rate_schedule': 'constant', 'learning_rate': 0.0007749349842627399, 'learning_rate_decay_fraction': 1.0, 'learning_rate_final_fraction': 0.05, 'learning_rate_polynomial_power': 1.0, 'weight_decay': 1.1957496756294423e-07, 'nmse_loss_weight': 0.17257378079061886, 'grad_clip_norm': 0.5, 'dropout': 0.09118634538381744, 'residual_scale': 0.5088494568176662}
+2026-06-27 14:11:00.565562: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-06-27 14:11:00.569344: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-06-27 14:11:01.562627: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+[OPTUNA-WORKER] start trial=3 pid=3318010 TF_GPU_ALLOCATOR=cuda_malloc_async TF_FORCE_GPU_ALLOW_GROWTH=true
+[OPTUNA-WORKER] visible_gpus=[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+[TRAIN] optimizer lr_schedule=constant learning_rate=0.000774935 weight_decay=1.19575e-07
+[TRAIN] seeds active_seed=7 training_seed=7 evaluation_seed=1007
+[TRAIN] starting from scratch
+2026-06-27 14:11:58.968384: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape inaxial_block_0/dropout/dropout_2/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1782594724.948123 3318042 device_compiler.h:186] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+[TRAIN] step=00001 loss=-1.60899 nmse_prop=0.06349 nmse_ls=0.06349 lr=7.749e-04 step_time=26.696s steps_per_s=0.037 gpu_mem=0.16GiB peak=12.87GiB
+[TRAIN] step=00100 loss=-1.00868 nmse_prop=0.13014 nmse_ls=0.13578 lr=7.749e-04 step_time=0.489s steps_per_s=1.024 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00200 loss=-1.50954 nmse_prop=0.07885 nmse_ls=0.07964 lr=7.749e-04 step_time=0.490s steps_per_s=1.377 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00300 loss=-0.52974 nmse_prop=0.20785 nmse_ls=0.23163 lr=7.749e-04 step_time=0.488s steps_per_s=1.553 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00400 loss=-1.26177 nmse_prop=0.10282 nmse_ls=0.10979 lr=7.749e-04 step_time=0.486s steps_per_s=1.659 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00500 loss=-1.59105 nmse_prop=0.07600 nmse_ls=0.07969 lr=7.749e-04 step_time=0.463s steps_per_s=1.731 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00600 loss=-1.10600 nmse_prop=0.12029 nmse_ls=0.14908 lr=7.749e-04 step_time=0.464s steps_per_s=1.784 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00700 loss=-0.65106 nmse_prop=0.18615 nmse_ls=0.27021 lr=7.749e-04 step_time=0.464s steps_per_s=1.823 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00800 loss=-1.65073 nmse_prop=0.07332 nmse_ls=0.08860 lr=7.749e-04 step_time=0.465s steps_per_s=1.853 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00900 loss=-1.95084 nmse_prop=0.05498 nmse_ls=0.05912 lr=7.749e-04 step_time=0.485s steps_per_s=1.877 gpu_mem=0.22GiB peak=12.99GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=1000 val_nmse=0.0763383
+[TRAIN] step=01000 loss=-1.23419 nmse_prop=0.10742 nmse_ls=0.21249 lr=7.749e-04 step_time=225.183s steps_per_s=1.330 gpu_mem=0.23GiB peak=12.99GiB
+[TRAIN] saved resumable state at step=1000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0003/checkpoints/training_state/ckpt-1000
+[OPTUNA-WORKER] trial=3 report step=1000 value=-1.1465854
+[TRAIN] step=01100 loss=-0.90211 nmse_prop=0.14839 nmse_ls=0.23228 lr=7.749e-04 step_time=0.489s steps_per_s=1.373 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=01200 loss=-2.06125 nmse_prop=0.05007 nmse_ls=0.05744 lr=7.749e-04 step_time=0.488s steps_per_s=1.412 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=01300 loss=-1.35758 nmse_prop=0.09796 nmse_ls=0.17961 lr=7.749e-04 step_time=0.442s steps_per_s=1.448 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=01400 loss=-2.10895 nmse_prop=0.04964 nmse_ls=0.06128 lr=7.749e-04 step_time=0.465s steps_per_s=1.480 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=01500 loss=-1.61192 nmse_prop=0.07728 nmse_ls=0.11108 lr=7.749e-04 step_time=0.471s steps_per_s=1.509 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=01600 loss=-0.84996 nmse_prop=0.15538 nmse_ls=0.26688 lr=7.749e-04 step_time=0.490s steps_per_s=1.535 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=01700 loss=-1.40816 nmse_prop=0.09240 nmse_ls=0.16289 lr=7.749e-04 step_time=0.470s steps_per_s=1.559 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=01800 loss=-1.14362 nmse_prop=0.12041 nmse_ls=0.20065 lr=7.749e-04 step_time=0.488s steps_per_s=1.581 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=01900 loss=-1.04830 nmse_prop=0.12919 nmse_ls=0.26106 lr=7.749e-04 step_time=0.467s steps_per_s=1.601 gpu_mem=0.23GiB peak=13.00GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=2000 val_nmse=0.0681235
+[TRAIN] step=02000 loss=-1.20894 nmse_prop=0.10780 nmse_ls=0.19441 lr=7.749e-04 step_time=225.918s steps_per_s=1.369 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] saved resumable state at step=2000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0003/checkpoints/training_state/ckpt-2000
+[OPTUNA-WORKER] trial=3 report step=2000 value=-1.1788744
+[TRAIN] step=02100 loss=-1.42704 nmse_prop=0.09057 nmse_ls=0.14375 lr=7.749e-04 step_time=0.489s steps_per_s=1.390 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=02200 loss=-1.12638 nmse_prop=0.12057 nmse_ls=0.22946 lr=7.749e-04 step_time=0.489s steps_per_s=1.411 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=02300 loss=-1.94006 nmse_prop=0.05873 nmse_ls=0.08558 lr=7.749e-04 step_time=0.464s steps_per_s=1.431 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=02400 loss=-1.07282 nmse_prop=0.12488 nmse_ls=0.23069 lr=7.749e-04 step_time=0.490s steps_per_s=1.450 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=02500 loss=-1.64667 nmse_prop=0.07354 nmse_ls=0.13670 lr=7.749e-04 step_time=0.467s steps_per_s=1.468 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=02600 loss=-1.49441 nmse_prop=0.08476 nmse_ls=0.15073 lr=7.749e-04 step_time=0.488s steps_per_s=1.485 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=02700 loss=-1.56734 nmse_prop=0.07928 nmse_ls=0.14896 lr=7.749e-04 step_time=0.463s steps_per_s=1.500 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=02800 loss=-1.43106 nmse_prop=0.09004 nmse_ls=0.21710 lr=7.749e-04 step_time=0.440s steps_per_s=1.516 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=02900 loss=-2.08721 nmse_prop=0.04984 nmse_ls=0.08061 lr=7.749e-04 step_time=0.462s steps_per_s=1.530 gpu_mem=0.23GiB peak=13.00GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=3000 val_nmse=0.0644116
+[TRAIN] step=03000 loss=-1.10476 nmse_prop=0.12167 nmse_ls=0.24963 lr=7.749e-04 step_time=214.999s steps_per_s=1.390 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] saved resumable state at step=3000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0003/checkpoints/training_state/ckpt-3000
+[OPTUNA-WORKER] trial=3 report step=3000 value=-1.1995803
+[TRAIN] step=03100 loss=-1.33731 nmse_prop=0.10004 nmse_ls=0.21744 lr=7.749e-04 step_time=0.463s steps_per_s=1.405 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=03200 loss=-2.03631 nmse_prop=0.05538 nmse_ls=0.07683 lr=7.749e-04 step_time=0.486s steps_per_s=1.420 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=03300 loss=-1.15445 nmse_prop=0.11735 nmse_ls=0.24084 lr=7.749e-04 step_time=0.489s steps_per_s=1.434 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=03400 loss=-2.28717 nmse_prop=0.04504 nmse_ls=0.06190 lr=7.749e-04 step_time=0.488s steps_per_s=1.447 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=03500 loss=-2.01616 nmse_prop=0.05465 nmse_ls=0.08218 lr=7.749e-04 step_time=0.488s steps_per_s=1.460 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=03600 loss=-1.75922 nmse_prop=0.06835 nmse_ls=0.11047 lr=7.749e-04 step_time=0.489s steps_per_s=1.473 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=03700 loss=-1.27495 nmse_prop=0.10370 nmse_ls=0.21251 lr=7.749e-04 step_time=0.489s steps_per_s=1.484 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=03800 loss=-1.63617 nmse_prop=0.07539 nmse_ls=0.13608 lr=7.749e-04 step_time=0.488s steps_per_s=1.496 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] step=03900 loss=-2.17596 nmse_prop=0.04591 nmse_ls=0.11536 lr=7.749e-04 step_time=0.418s steps_per_s=1.507 gpu_mem=0.23GiB peak=13.00GiB
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+WARNING:tensorflow:Model's `__init__()` arguments contain non-serializable objects. Please implement a `get_config()` method in the subclassed Model for proper saving and loading. Defaulting to empty config.
+[TRAIN] saved new best weights at step=4000 val_nmse=0.060122
+[TRAIN] step=04000 loss=-2.25826 nmse_prop=0.04373 nmse_ls=0.06770 lr=7.749e-04 step_time=213.077s steps_per_s=1.403 gpu_mem=0.23GiB peak=13.00GiB
+[TRAIN] saved resumable state at step=4000 reason=periodic: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0003/checkpoints/training_state/ckpt-4000
+[OPTUNA-WORKER] trial=3 report step=4000 value=-1.2429583
+2026-06-27 14:59:33.197565: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:306] gpu_async_0 cuMemAllocAsync failed to allocate 55050240 bytes: CUDA error: out of memory (CUDA_ERROR_OUT_OF_MEMORY)
+ Reported by CUDA: Free memory/Total memory: 17694720/85017493504
+2026-06-27 14:59:33.197724: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:311] Stats: Limit:                     82576277504
+InUse:                     13844181591
+MaxInUse:                  13956877807
+NumAllocs:                    24865892
+MaxAllocSize:                506462208
+Reserved:                            0
+PeakReserved:                        0
+LargestFreeBlock:                    0
+
+2026-06-27 14:59:33.197942: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:63] Histogram of current allocation: (allocation_size_in_bytes, nb_allocation_of_that_sizes), ...;
+2026-06-27 14:59:33.197973: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1, 11
+2026-06-27 14:59:33.197989: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 4, 12516
+2026-06-27 14:59:33.198011: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 8, 45
+2026-06-27 14:59:33.198027: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 12, 12
+2026-06-27 14:59:33.198042: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 16, 11
+2026-06-27 14:59:33.198058: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 24, 10
+2026-06-27 14:59:33.198074: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 28, 8
+2026-06-27 14:59:33.198090: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 32, 1
+2026-06-27 14:59:33.198105: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 40, 4
+2026-06-27 14:59:33.198121: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 64, 26
+2026-06-27 14:59:33.198137: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 80, 4
+2026-06-27 14:59:33.198153: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 96, 2
+2026-06-27 14:59:33.198168: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 112, 6
+2026-06-27 14:59:33.198184: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 128, 7
+2026-06-27 14:59:33.198200: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 192, 13
+2026-06-27 14:59:33.198215: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 224, 2
+2026-06-27 14:59:33.198231: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 256, 22
+2026-06-27 14:59:33.198247: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 336, 2
+2026-06-27 14:59:33.198263: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 384, 29
+2026-06-27 14:59:33.198278: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 448, 5
+2026-06-27 14:59:33.198294: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 512, 24
+2026-06-27 14:59:33.198310: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 768, 8
+2026-06-27 14:59:33.198326: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1028, 1
+2026-06-27 14:59:33.198341: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1152, 4
+2026-06-27 14:59:33.198357: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1216, 1
+2026-06-27 14:59:33.198373: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1280, 375
+2026-06-27 14:59:33.198389: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1536, 5
+2026-06-27 14:59:33.198404: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1792, 2
+2026-06-27 14:59:33.198420: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2048, 1
+2026-06-27 14:59:33.198436: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2304, 1
+2026-06-27 14:59:33.198451: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2560, 36
+2026-06-27 14:59:33.198467: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2688, 2
+2026-06-27 14:59:33.198489: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 3072, 2
+2026-06-27 14:59:33.198505: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 3136, 1
+2026-06-27 14:59:33.198521: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 3584, 3
+2026-06-27 14:59:33.198537: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 4864, 1
+2026-06-27 14:59:33.198552: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 5376, 2
+2026-06-27 14:59:33.198568: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 6144, 1
+2026-06-27 14:59:33.198584: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 7296, 1
+2026-06-27 14:59:33.198599: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 8064, 1
+2026-06-27 14:59:33.198615: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 9216, 1
+2026-06-27 14:59:33.198631: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 9728, 1
+2026-06-27 14:59:33.198647: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 10752, 4
+2026-06-27 14:59:33.198662: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 11520, 24
+2026-06-27 14:59:33.198678: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 12288, 1
+2026-06-27 14:59:33.198694: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 12544, 1
+2026-06-27 14:59:33.198709: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 14336, 1
+2026-06-27 14:59:33.198725: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 16128, 2
+2026-06-27 14:59:33.198741: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 18816, 1
+2026-06-27 14:59:33.198757: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 19968, 9
+2026-06-27 14:59:33.198772: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 21504, 4
+2026-06-27 14:59:33.198788: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 25088, 1
+2026-06-27 14:59:33.198804: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 30720, 4
+2026-06-27 14:59:33.198820: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 32256, 2
+2026-06-27 14:59:33.198835: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 39936, 2
+2026-06-27 14:59:33.198851: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 40960, 34
+2026-06-27 14:59:33.198867: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 43008, 2
+2026-06-27 14:59:33.198882: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 59904, 1
+2026-06-27 14:59:33.198898: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 79872, 2
+2026-06-27 14:59:33.198914: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 81920, 4
+2026-06-27 14:59:33.198930: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 97280, 4
+2026-06-27 14:59:33.198945: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 119808, 1
+2026-06-27 14:59:33.198961: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 159744, 1
+2026-06-27 14:59:33.198977: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 163840, 5
+2026-06-27 14:59:33.198993: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 172032, 49
+2026-06-27 14:59:33.199012: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 190464, 4
+2026-06-27 14:59:33.199033: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 194560, 4
+2026-06-27 14:59:33.199049: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 216320, 3
+2026-06-27 14:59:33.199065: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 409600, 224
+2026-06-27 14:59:33.199080: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 602112, 6
+2026-06-27 14:59:33.199096: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 819200, 72
+2026-06-27 14:59:33.199112: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 1376256, 1
+2026-06-27 14:59:33.199127: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2408448, 6
+2026-06-27 14:59:33.199143: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 2752512, 3
+2026-06-27 14:59:33.199159: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 4128768, 7
+2026-06-27 14:59:33.199175: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 5505024, 4
+2026-06-27 14:59:33.199190: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 8257536, 2
+2026-06-27 14:59:33.199206: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 9633792, 12
+2026-06-27 14:59:33.199222: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 11010048, 6
+2026-06-27 14:59:33.199237: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 13762560, 24
+2026-06-27 14:59:33.199253: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 16515072, 7
+2026-06-27 14:59:33.199269: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 22020096, 1
+2026-06-27 14:59:33.199285: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 27525120, 6
+2026-06-27 14:59:33.199300: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 29073408, 1
+2026-06-27 14:59:33.199316: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 55050240, 169
+2026-06-27 14:59:33.199332: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 66060288, 12
+2026-06-27 14:59:33.199348: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:66] 110100480, 24
+2026-06-27 14:59:33.199370: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:97] CU_MEMPOOL_ATTR_RESERVED_MEM_CURRENT: 83953188864
+2026-06-27 14:59:33.199399: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:99] CU_MEMPOOL_ATTR_USED_MEM_CURRENT: 13844181591
+2026-06-27 14:59:33.199424: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:100] CU_MEMPOOL_ATTR_RESERVED_MEM_HIGH: 83953188864
+2026-06-27 14:59:33.199450: E external/local_xla/xla/stream_executor/gpu/gpu_cudamallocasync_allocator.cc:101] CU_MEMPOOL_ATTR_USED_MEM_HIGH: 13956877807
+[TRAIN] saved resumable state at step=4029 reason=resource_exhausted: /scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0003/checkpoints/training_state/ckpt-4029
+[OPTUNA-WORKER] resource_exhausted trial=3: Graph execution error:
+
+Detected at node gradient_tape/delta_head/Conv2D/Conv2DBackpropInput defined at (most recent call last):
+  File "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/scripts/run_optuna_1dmrs_trial_worker.py", line 232, in <module>
+
+  File "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/scripts/run_optuna_1dmrs_trial_worker.py", line 142, in main
+
+  File "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/src/upair5g/training.py", line 659, in train_model
+
+  File "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/src/upair5g/training.py", line 261, in _train_step
+
+OOM when allocating tensor with shape[32,14,96,320] and type float on /job:localhost/replica:0/task:0/device:GPU:0 by allocator gpu_async_0
+	 [[{{node gradient_tape/delta_head/Conv2D/Conv2DBackpropInput}}]]
+Hint: If you want to see a list of allocated tensors when OOM happens, add report_tensor_allocations_upon_oom to RunOptions for current allocation info. This isn't available when running in Eager mode.
+ [Op:__inference__train_step_90507]
+[OPTUNA-ISO] FAILED trial=3 due to resource_exhausted; not counted as finished tuning evidence.
+[OPTUNA] no completed trials; skipping best-params export.
+[OPTUNA-ISO] starting stage=B trial=4 trial_id=5 params={'batch_size_train': 32, 'batch_size_eval': 32, 'learning_rate_schedule': 'cosine_decay', 'learning_rate': 0.001199270587979418, 'learning_rate_decay_fraction': 1.25, 'learning_rate_final_fraction': 0.08059905686377618, 'learning_rate_polynomial_power': 1.0, 'weight_decay': 8.271896538834887e-06, 'nmse_loss_weight': 0.26734213832907167, 'grad_clip_norm': 0.5, 'dropout': 0.00835121089124563, 'residual_scale': 0.44652798477643935}
+[OPTUNA-ISO] launching worker trial=4 pid=<pending> params={'batch_size_train': 32, 'batch_size_eval': 32, 'learning_rate_schedule': 'cosine_decay', 'learning_rate': 0.001199270587979418, 'learning_rate_decay_fraction': 1.25, 'learning_rate_final_fraction': 0.08059905686377618, 'learning_rate_polynomial_power': 1.0, 'weight_decay': 8.271896538834887e-06, 'nmse_loss_weight': 0.26734213832907167, 'grad_clip_norm': 0.5, 'dropout': 0.00835121089124563, 'residual_scale': 0.44652798477643935}
+2026-06-27 15:00:25.196876: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-06-27 15:00:25.201778: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-06-27 15:00:26.304483: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+[OPTUNA-WORKER] start trial=4 pid=3327227 TF_GPU_ALLOCATOR=cuda_malloc_async TF_FORCE_GPU_ALLOW_GROWTH=true
+[OPTUNA-WORKER] visible_gpus=[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+[TRAIN] optimizer lr_schedule=cosine_decay learning_rate=0.00119927 weight_decay=8.2719e-06
+[TRAIN] seeds active_seed=7 training_seed=7 evaluation_seed=1007
+[TRAIN] starting from scratch
+2026-06-27 15:01:23.928326: E tensorflow/core/grappler/optimizers/meta_optimizer.cc:961] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape inaxial_block_0/dropout/dropout_2/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1782597691.293507 3327261 device_compiler.h:186] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+[TRAIN] step=00001 loss=-1.60297 nmse_prop=0.06349 nmse_ls=0.06349 lr=1.199e-03 step_time=28.032s steps_per_s=0.036 gpu_mem=0.16GiB peak=12.87GiB
+[TRAIN] step=00100 loss=-0.99328 nmse_prop=0.13048 nmse_ls=0.13578 lr=1.199e-03 step_time=0.485s steps_per_s=1.009 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00200 loss=-1.49681 nmse_prop=0.07999 nmse_ls=0.07964 lr=1.199e-03 step_time=0.484s steps_per_s=1.368 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00300 loss=-0.51387 nmse_prop=0.20655 nmse_ls=0.23163 lr=1.198e-03 step_time=0.483s steps_per_s=1.550 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00400 loss=-1.23908 nmse_prop=0.10304 nmse_ls=0.10979 lr=1.197e-03 step_time=0.483s steps_per_s=1.660 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00500 loss=-1.58297 nmse_prop=0.07563 nmse_ls=0.07969 lr=1.196e-03 step_time=0.459s steps_per_s=1.733 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00600 loss=-1.10454 nmse_prop=0.11876 nmse_ls=0.14908 lr=1.195e-03 step_time=0.459s steps_per_s=1.788 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00700 loss=-0.65717 nmse_prop=0.18161 nmse_ls=0.27021 lr=1.193e-03 step_time=0.462s steps_per_s=1.829 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00800 loss=-1.65403 nmse_prop=0.07240 nmse_ls=0.08860 lr=1.192e-03 step_time=0.461s steps_per_s=1.858 gpu_mem=0.22GiB peak=12.99GiB
+[TRAIN] step=00900 loss=-1.81521 nmse_prop=0.05677 nmse_ls=0.05912 lr=1.190e-03 step_time=0.485s steps_per_s=1.883 gpu_mem=0.22GiB peak=12.99GiB

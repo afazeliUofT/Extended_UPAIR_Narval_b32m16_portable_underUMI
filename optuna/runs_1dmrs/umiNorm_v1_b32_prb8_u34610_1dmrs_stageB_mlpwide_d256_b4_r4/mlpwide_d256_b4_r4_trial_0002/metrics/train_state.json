@@ -1,23 +1,23 @@
 {
-  "best_val": 0.06143192890643453,
+  "best_val": 0.051094602851662785,
   "best_weights_path": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_mlpwide_d256_b4_r4/mlpwide_d256_b4_r4_trial_0002/checkpoints/best.weights.h5",
   "checkpoint_metrics": {
-    "last_loss": -1.094628095626831,
-    "last_nmse_ls": 0.28055763244628906,
-    "last_nmse_prop": 0.12774448096752167
+    "last_loss": -1.5445057153701782,
+    "last_nmse_ls": 0.2427830696105957,
+    "last_nmse_prop": 0.08293046802282333
   },
   "last_metrics": {
-    "ebno_db": -5.90297269821167,
-    "learning_rate": 0.0003724577254615724,
-    "loss": -1.094628095626831,
-    "loss_nll": -1.1130777597427368,
-    "nmse_ls": 0.28055763244628906,
-    "nmse_prop": 0.12774448096752167,
-    "num_users": 4,
-    "step": 6000,
-    "step_elapsed_s": 174.9220276250271,
-    "steps_per_s": 1.6741846942733076,
-    "training_elapsed_s": 3583.833982310025,
+    "ebno_db": -5.393690586090088,
+    "learning_rate": 0.00010982596722897142,
+    "loss": -1.5445057153701782,
+    "loss_nll": -1.5564830303192139,
+    "nmse_ls": 0.2427830696105957,
+    "nmse_prop": 0.08293046802282333,
+    "num_users": 3,
+    "step": 12000,
+    "step_elapsed_s": 175.92723124998156,
+    "steps_per_s": 1.6858905060907188,
+    "training_elapsed_s": 7117.899980245973,
     "val_batch_size": 32,
     "val_ebno_db": "multi",
     "val_ebno_db_values": [
@@ -28,32 +28,32 @@
       4.0
     ],
     "val_microbatch_size": 16,
-    "val_nmse_ls": 0.11933516274439171,
-    "val_nmse_prop": 0.06143192890643453,
+    "val_nmse_ls": 0.1084690266676868,
+    "val_nmse_prop": 0.051972936159775905,
     "val_snr_hist": {
-      "-2.0": 20,
-      "-4.0": 24,
-      "0.0": 25,
-      "2.0": 17,
-      "4.0": 10
+      "-2.0": 23,
+      "-4.0": 16,
+      "0.0": 19,
+      "2.0": 24,
+      "4.0": 14
     },
     "val_user_count_hist": {
-      "1": 5,
-      "2": 15,
-      "3": 35,
-      "4": 41
+      "1": 9,
+      "2": 11,
+      "3": 28,
+      "4": 48
     }
   },
-  "latest_step": 6000,
-  "latest_training_state_checkpoint": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_mlpwide_d256_b4_r4/mlpwide_d256_b4_r4_trial_0002/checkpoints/training_state/ckpt-6000",
+  "latest_step": 12000,
+  "latest_training_state_checkpoint": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_mlpwide_d256_b4_r4/mlpwide_d256_b4_r4_trial_0002/checkpoints/training_state/ckpt-12000",
   "resume_enabled": true,
-  "save_reason": "periodic",
+  "save_reason": "final",
   "total_steps": 12000,
-  "training_complete": false,
+  "training_complete": true,
   "training_parameters": {
     "batch_size_eval": 32,
     "batch_size_train": 32,
-    "current_learning_rate": 0.0003724577254615724,
+    "current_learning_rate": 0.00010982596722897142,
     "eval_every": 1000,
     "evaluation_seed": 1007,
     "grad_clip_norm": 0.5,

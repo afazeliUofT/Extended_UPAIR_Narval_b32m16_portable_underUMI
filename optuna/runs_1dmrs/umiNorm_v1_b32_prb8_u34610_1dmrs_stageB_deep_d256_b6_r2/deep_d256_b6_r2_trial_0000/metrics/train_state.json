@@ -1,23 +1,23 @@
 {
-  "best_val": 0.061415486328769475,
+  "best_val": 0.04852088709594682,
   "best_weights_path": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2/deep_d256_b6_r2_trial_0000/checkpoints/best.weights.h5",
   "checkpoint_metrics": {
-    "last_loss": -2.255253314971924,
-    "last_nmse_ls": 0.06769630312919617,
-    "last_nmse_prop": 0.043978579342365265
+    "last_loss": -1.5580766201019287,
+    "last_nmse_ls": 0.2427830696105957,
+    "last_nmse_prop": 0.07928848266601562
   },
   "last_metrics": {
-    "ebno_db": 2.232823371887207,
+    "ebno_db": -5.393690586090088,
     "learning_rate": 0.0009175824816338718,
-    "loss": -2.255253314971924,
-    "loss_nll": -2.276555061340332,
-    "nmse_ls": 0.06769630312919617,
-    "nmse_prop": 0.043978579342365265,
+    "loss": -1.5580766201019287,
+    "loss_nll": -1.596481204032898,
+    "nmse_ls": 0.2427830696105957,
+    "nmse_prop": 0.07928848266601562,
     "num_users": 3,
-    "step": 4000,
-    "step_elapsed_s": 220.85670794011094,
-    "steps_per_s": 1.4839846154316498,
-    "training_elapsed_s": 2695.4457333349856,
+    "step": 12000,
+    "step_elapsed_s": 226.84573253092822,
+    "steps_per_s": 1.5005151927953266,
+    "training_elapsed_s": 7997.253248495981,
     "val_batch_size": 32,
     "val_ebno_db": "multi",
     "val_ebno_db_values": [
@@ -28,28 +28,28 @@
       4.0
     ],
     "val_microbatch_size": 16,
-    "val_nmse_ls": 0.11423495997829984,
-    "val_nmse_prop": 0.061415486328769475,
+    "val_nmse_ls": 0.1084690266676868,
+    "val_nmse_prop": 0.049668416836842276,
     "val_snr_hist": {
-      "-2.0": 21,
-      "-4.0": 21,
-      "0.0": 22,
-      "2.0": 17,
-      "4.0": 15
+      "-2.0": 23,
+      "-4.0": 16,
+      "0.0": 19,
+      "2.0": 24,
+      "4.0": 14
     },
     "val_user_count_hist": {
-      "1": 5,
-      "2": 16,
-      "3": 25,
-      "4": 50
+      "1": 9,
+      "2": 11,
+      "3": 28,
+      "4": 48
     }
   },
-  "latest_step": 4000,
-  "latest_training_state_checkpoint": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2/deep_d256_b6_r2_trial_0000/checkpoints/training_state/ckpt-4000",
+  "latest_step": 12000,
+  "latest_training_state_checkpoint": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2/deep_d256_b6_r2_trial_0000/checkpoints/training_state/ckpt-12000",
   "resume_enabled": true,
-  "save_reason": "periodic",
+  "save_reason": "final",
   "total_steps": 12000,
-  "training_complete": false,
+  "training_complete": true,
   "training_parameters": {
     "batch_size_eval": 32,
     "batch_size_train": 32,

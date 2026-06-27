@@ -1,53 +1,28 @@
 {
-  "best_val": 0.07908357227764402,
+  "best_val": 0.06208308999581883,
   "best_weights_path": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_narrow_d192_b4_r2/narrow_d192_b4_r2_trial_0002/checkpoints/best.weights.h5",
   "checkpoint_metrics": {
-    "last_loss": -1.1908272504806519,
-    "last_nmse_ls": 0.21249349415302277,
-    "last_nmse_prop": 0.11067475378513336
+    "last_loss": -2.0451533794403076,
+    "last_nmse_ls": 0.08694024384021759,
+    "last_nmse_prop": 0.054110728204250336
   },
   "last_metrics": {
-    "ebno_db": -4.886449813842773,
+    "ebno_db": 0.7505550384521484,
     "learning_rate": 0.0011946390150114894,
-    "loss": -1.1908272504806519,
-    "loss_nll": -1.2358434200286865,
-    "nmse_ls": 0.21249349415302277,
-    "nmse_prop": 0.11067475378513336,
-    "num_users": 1,
-    "step": 1000,
-    "step_elapsed_s": 181.33960165595636,
-    "steps_per_s": 1.7120662934559159,
-    "training_elapsed_s": 584.0895319429692,
-    "val_batch_size": 32,
-    "val_ebno_db": "multi",
-    "val_ebno_db_values": [
-      -4.0,
-      -2.0,
-      0.0,
-      2.0,
-      4.0
-    ],
-    "val_microbatch_size": 16,
-    "val_nmse_ls": 0.106999559502583,
-    "val_nmse_prop": 0.07908357227764402,
-    "val_snr_hist": {
-      "-2.0": 21,
-      "-4.0": 15,
-      "0.0": 23,
-      "2.0": 21,
-      "4.0": 16
-    },
-    "val_user_count_hist": {
-      "1": 4,
-      "2": 19,
-      "3": 37,
-      "4": 36
-    }
+    "loss": -2.0451533794403076,
+    "loss_nll": -2.06716251373291,
+    "nmse_ls": 0.08694024384021759,
+    "nmse_prop": 0.054110728204250336,
+    "num_users": 3,
+    "step": 9791,
+    "step_elapsed_s": 0.3564373409608379,
+    "steps_per_s": 1.8813835296147854,
+    "training_elapsed_s": 5204.148886115057
   },
-  "latest_step": 1000,
-  "latest_training_state_checkpoint": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_narrow_d192_b4_r2/narrow_d192_b4_r2_trial_0002/checkpoints/training_state/ckpt-1000",
+  "latest_step": 9791,
+  "latest_training_state_checkpoint": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_narrow_d192_b4_r2/narrow_d192_b4_r2_trial_0002/checkpoints/training_state/ckpt-9791",
   "resume_enabled": true,
-  "save_reason": "periodic",
+  "save_reason": "resource_exhausted",
   "total_steps": 12000,
   "training_complete": false,
   "training_parameters": {
