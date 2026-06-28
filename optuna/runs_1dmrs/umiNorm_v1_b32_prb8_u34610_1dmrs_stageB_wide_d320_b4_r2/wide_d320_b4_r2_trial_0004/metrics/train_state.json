@@ -1,0 +1,55 @@
+{
+  "best_val": 0.06499553887018313,
+  "best_weights_path": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_d320_b4_r2/wide_d320_b4_r2_trial_0004/checkpoints/best.weights.h5",
+  "checkpoint_metrics": {
+    "last_loss": -1.1430169343948364,
+    "last_nmse_ls": 0.26364633440971375,
+    "last_nmse_prop": 0.11979659646749496
+  },
+  "last_metrics": {
+    "ebno_db": -5.729658126831055,
+    "learning_rate": 0.0002830135344993323,
+    "loss": -1.1430169343948364,
+    "loss_nll": -1.1499807834625244,
+    "nmse_ls": 0.26364633440971375,
+    "nmse_prop": 0.11979659646749496,
+    "num_users": 4,
+    "step": 3863,
+    "step_elapsed_s": 0.42671557096764445,
+    "steps_per_s": 1.7447819109635727,
+    "training_elapsed_s": 2214.030289818067
+  },
+  "latest_step": 3863,
+  "latest_training_state_checkpoint": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_d320_b4_r2/wide_d320_b4_r2_trial_0004/checkpoints/training_state/ckpt-3863",
+  "resume_enabled": true,
+  "save_reason": "resource_exhausted",
+  "total_steps": 12000,
+  "training_complete": false,
+  "training_parameters": {
+    "batch_size_eval": 32,
+    "batch_size_train": 32,
+    "current_learning_rate": 0.00028293757350184023,
+    "eval_every": 1000,
+    "evaluation_seed": 1007,
+    "grad_clip_norm": 0.5,
+    "learning_rate": 0.0004568972058255479,
+    "learning_rate_schedule": {
+      "decay_rate": 0.96,
+      "decay_steps": 9000.0,
+      "final_fraction": 0.02308016679308127,
+      "learning_rate": 0.0004568972058255479,
+      "polynomial_power": 1.0,
+      "restart_first_decay_steps": 2500.0,
+      "restart_m_mul": 0.8,
+      "restart_t_mul": 2.0,
+      "schedule": "cosine_decay"
+    },
+    "memory_cleanup_every_steps": 100,
+    "nmse_loss_weight": 0.05813033561196787,
+    "seed": 7,
+    "training_seed": 7,
+    "val_microbatch_size": 16,
+    "val_steps": 96,
+    "weight_decay": 9.040091747332144e-06
+  }
+}

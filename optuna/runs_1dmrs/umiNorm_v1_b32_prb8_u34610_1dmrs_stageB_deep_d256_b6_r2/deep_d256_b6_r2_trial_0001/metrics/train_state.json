@@ -1,0 +1,55 @@
+{
+  "best_val": 0.04706212258315645,
+  "best_weights_path": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2/deep_d256_b6_r2_trial_0001/checkpoints/best.weights.h5",
+  "checkpoint_metrics": {
+    "last_loss": -2.043766975402832,
+    "last_nmse_ls": 0.103470578789711,
+    "last_nmse_prop": 0.05501397326588631
+  },
+  "last_metrics": {
+    "ebno_db": -0.047322750091552734,
+    "learning_rate": 0.00017144995217677206,
+    "loss": -2.043766975402832,
+    "loss_nll": -2.060312509536743,
+    "nmse_ls": 0.103470578789711,
+    "nmse_prop": 0.05501397326588631,
+    "num_users": 4,
+    "step": 11598,
+    "step_elapsed_s": 0.4482785660075024,
+    "steps_per_s": 1.527911581679512,
+    "training_elapsed_s": 7590.753378052963
+  },
+  "latest_step": 11598,
+  "latest_training_state_checkpoint": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_deep_d256_b6_r2/deep_d256_b6_r2_trial_0001/checkpoints/training_state/ckpt-11598",
+  "resume_enabled": true,
+  "save_reason": "resource_exhausted",
+  "total_steps": 12000,
+  "training_complete": false,
+  "training_parameters": {
+    "batch_size_eval": 32,
+    "batch_size_train": 32,
+    "current_learning_rate": 0.00017142368596978486,
+    "eval_every": 1000,
+    "evaluation_seed": 1007,
+    "grad_clip_norm": 0.5,
+    "learning_rate": 0.0009592546085393783,
+    "learning_rate_schedule": {
+      "decay_rate": 0.96,
+      "decay_steps": 15000.0,
+      "final_fraction": 0.1311613586599023,
+      "learning_rate": 0.0009592546085393783,
+      "polynomial_power": 1.9583023083951345,
+      "restart_first_decay_steps": 2500.0,
+      "restart_m_mul": 0.8,
+      "restart_t_mul": 2.0,
+      "schedule": "polynomial_decay"
+    },
+    "memory_cleanup_every_steps": 100,
+    "nmse_loss_weight": 0.30075331676229844,
+    "seed": 7,
+    "training_seed": 7,
+    "val_microbatch_size": 16,
+    "val_steps": 96,
+    "weight_decay": 1.1466706433076556e-07
+  }
+}

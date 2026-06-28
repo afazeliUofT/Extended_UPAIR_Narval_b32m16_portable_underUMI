@@ -12,9 +12,9 @@
     "weight_decay": 2.7524556084291565e-07
   },
   "best_value": -1.2765235358201261,
-  "completed_trials": 2,
-  "failed_trials": 1,
-  "finished_trials": 2,
+  "completed_trials": 4,
+  "failed_trials": 2,
+  "finished_trials": 4,
   "fixed_constraints": {
     "clean_case": true,
     "dmrs_length": 1,
