@@ -164,12 +164,22 @@ upair_ensure_venv() {
   export PYTHONPATH="${UPAIR_REPO_ROOT}/src:${UPAIR_REPO_ROOT}/scripts:${PYTHONPATH:-}"
 
   echo "[ENV] Checking installed package metadata only; TensorFlow/Sionna are not imported here."
-  if [[ "${created}" == "1" ]] || ! _upair_verify_package_metadata >/dev/null 2>&1; then
+  local meta_log="${UPAIR_REPO_PARENT}/.upair_meta_check.$$.log"
+  if [[ "${created}" == "1" ]] || ! _upair_verify_package_metadata >"${meta_log}" 2>&1; then
+    if [[ "${UPAIR_ALLOW_INSTALL:-0}" != "1" ]]; then
+      cat "${meta_log}" >&2 || true
+      rm -f "${meta_log}" || true
+      echo "[ENV-FATAL] Package metadata check failed, but automatic pip install is disabled." >&2
+      echo "[ENV-FATAL] This prevents accidental writes to Compute Canada read-only CVMFS Python paths." >&2
+      echo "[ENV-FATAL] To intentionally rebuild/fix the venv, set UPAIR_ALLOW_INSTALL=1 and run on a suitable node." >&2
+      return 2
+    fi
     echo "[ENV] Installing/updating requirements from ${UPAIR_REQUIREMENTS_FILE}"
     python -m pip install --upgrade pip setuptools wheel
     python -m pip install -r "${UPAIR_REQUIREMENTS_FILE}"
     python -m pip install --no-deps -e "${UPAIR_REPO_ROOT}"
   fi
+  rm -f "${meta_log}" || true
 
   _upair_verify_package_metadata
 

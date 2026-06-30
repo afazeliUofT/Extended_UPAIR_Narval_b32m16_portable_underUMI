@@ -1,0 +1,55 @@
+{
+  "best_val": 0.05634751416315945,
+  "best_weights_path": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0007/checkpoints/best.weights.h5",
+  "checkpoint_metrics": {
+    "last_loss": -1.9473146200180054,
+    "last_nmse_ls": 0.16699931025505066,
+    "last_nmse_prop": 0.055581964552402496
+  },
+  "last_metrics": {
+    "ebno_db": -3.5400876998901367,
+    "learning_rate": 0.0004836255975533277,
+    "loss": -1.9473146200180054,
+    "loss_nll": -1.9710713624954224,
+    "nmse_ls": 0.16699931025505066,
+    "nmse_prop": 0.055581964552402496,
+    "num_users": 2,
+    "step": 6212,
+    "step_elapsed_s": 0.4432219611480832,
+    "steps_per_s": 1.4231584476471661,
+    "training_elapsed_s": 4364.939132582163
+  },
+  "latest_step": 6212,
+  "latest_training_state_checkpoint": "/scratch/rsadve1/Extended_UPAIR_Narval_b32m16_portable_underUMI/optuna/runs_1dmrs/umiNorm_v1_b32_prb8_u34610_1dmrs_stageB_wide_deep_d320_b6_r2/wide_deep_d320_b6_r2_trial_0007/checkpoints/training_state/ckpt-6212",
+  "resume_enabled": true,
+  "save_reason": "resource_exhausted",
+  "total_steps": 12000,
+  "training_complete": false,
+  "training_parameters": {
+    "batch_size_eval": 32,
+    "batch_size_train": 32,
+    "current_learning_rate": 0.0004836255975533277,
+    "eval_every": 1000,
+    "evaluation_seed": 1007,
+    "grad_clip_norm": 0.5,
+    "learning_rate": 0.0004836255912377222,
+    "learning_rate_schedule": {
+      "decay_rate": 0.96,
+      "decay_steps": 12000.0,
+      "final_fraction": 0.05,
+      "learning_rate": 0.0004836255912377222,
+      "polynomial_power": 1.0,
+      "restart_first_decay_steps": 2500.0,
+      "restart_m_mul": 0.8,
+      "restart_t_mul": 2.0,
+      "schedule": "constant"
+    },
+    "memory_cleanup_every_steps": 100,
+    "nmse_loss_weight": 0.4274172298450684,
+    "seed": 7,
+    "training_seed": 7,
+    "val_microbatch_size": 16,
+    "val_steps": 96,
+    "weight_decay": 1.1922049279863218e-07
+  }
+}

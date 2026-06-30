@@ -13,7 +13,7 @@
   },
   "best_value": -1.3845359025264223,
   "completed_trials": 1,
-  "failed_trials": 5,
+  "failed_trials": 10,
   "finished_trials": 1,
   "fixed_constraints": {
     "clean_case": true,
